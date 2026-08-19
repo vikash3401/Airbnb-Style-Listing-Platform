@@ -2,7 +2,7 @@
 
 StayHub is a full-stack web application that allows users to discover, create, and review luxury stays and unique travel experiences around the world. Built with Node.js, Express, MongoDB, and EJS, it provides a smooth and responsive experience with authentication, maps, and image uploads.
 
-#🌐 Live Demo
+# 🌐 Live Demo
 https://airbnb-style-listing-platform.onrender.com/
 
 ## 🚀 Features
