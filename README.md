@@ -1,21 +1,24 @@
-# StayHub – Luxury Stays & Unique Getaways
+# Airbnb-Style-Listing-Platform – Luxury Stays & Unique Getaways
 
 StayHub is a full-stack web application that allows users to discover, create, and review luxury stays and unique travel experiences around the world. Built with Node.js, Express, MongoDB, and EJS, it provides a smooth and responsive experience with authentication, maps, and image uploads.
 
 # 🌐 Live Demo
-https://airbnb-style-listing-platform.onrender.com/
+👉 https://airbnb-style-listing-platform.onrender.com/
 
 ## 🚀 Features
 
-- Search listings by title, location, or country
-- Filter listings by category
-- Create, edit, and delete listings
-- User authentication (Register/Login/Logout)
-- Add reviews and ratings
-- Interactive map with geo-location
-- Image upload using Cloudinary
-- Protected routes for logged-in users
-- Fully responsive design
+- 🔐 User registration and login
+- 🏠 Create, view, edit, and delete property listings
+- ⭐ Add manage reviews and ratings
+- 👤 User authentication (Register/Login/Logout)
+- 🔒 Protected routes and listing ownership validation
+- 📸 Image upload using Cloudinary
+- 🗺️ Interactive maps using Leaflet.js and OpenStreetMap
+- 📍 Location geocoding using Nominatim API
+- 💾 MongoDB Atlas database
+- 📱 Responsive UI using Bootstrap 5
+- ⚡ Session-based authentication
+- 🚨 Error handling and flash messages
 
 ---
 
@@ -153,4 +156,4 @@ The app will run at: **http://localhost:8080**
 - Image URL and filename saved in database
 
 
-*Built with ❤️ using Node.js, Express, MongoDB, and EJS*
+*Built with 🧩 using Node.js, Express, MongoDB, and EJS*
