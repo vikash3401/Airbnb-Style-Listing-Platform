@@ -110,9 +110,9 @@ PORT=8080
 ATLASDB_URL=your_mongodb_url
 SECRET=your_secret_key
 
-CLOUDINARY_CLOUD_NAME=your_cloud_name
-CLOUDINARY_API_KEY=your_api_key
-CLOUDINARY_API_SECRET=your_api_secret
+CLOUD_NAME=your_cloud_name
+CLOUD_API_KEY=your_api_key
+CLOUD_API_SECRET=your_api_secret
 ```
 
 ### 5. Run the project
